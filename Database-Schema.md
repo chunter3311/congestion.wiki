@@ -7,23 +7,22 @@
 | email  |  string | not null, unique  |
 | password  | binary  | not null  |
 
-## Notes
+## Puzzles
 
 | column name  | data type  | details  |
 |:-:|:-:|:-:|
 |id   | integer  | primary key, not null  |
-| title  | string  | default: 'Untitled', nullable  |
+| number | integer  | not null  |
 | content  | string  | nullable  |
 | userId  | integer  | foreign key: Users, not null  |
 | notebookId  | integer  | foreign key: Notebooks, nullable  |
 
-## Notebooks
+## Packs
 
 | column name  | data type  | details  |
 |:-:|:-:|:-:|
 |id   | integer  | primary key, not null  |
-| title  | string  | not null  |
-| isDefault  | boolean  | not null  |
+| number  | integer  | not null  |
 | userId  | integer  | foreign key: Users, not null  |
 
 ## Tags
