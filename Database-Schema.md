@@ -13,9 +13,12 @@
 |:-:|:-:|:-:|
 |id   | integer  | primary key, not null  |
 | number | integer  | not null  |
-| content  | string  | nullable  |
+| movesNumber | integer  | not null  |
+| stars | integer  | not null  |
+| plays | integer  | not null  |
+| difficulty | string  | nullable  |
 | userId  | integer  | foreign key: Users, not null  |
-| notebookId  | integer  | foreign key: Notebooks, nullable  |
+| packId  | integer  | foreign key: Packs, nullable  |
 
 ## Packs
 
