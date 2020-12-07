@@ -8,7 +8,7 @@
 
 ***
 
-![User Puzzle Packs](https://i.imgur.com/1fW4Ho3.jpg)
+![User Puzzle Packs](https://i.imgur.com/FeZ2H5S.jpg)
 **User Puzzle Packs**
 
 ***
