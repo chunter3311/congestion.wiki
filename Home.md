@@ -8,4 +8,4 @@ This web app was inspired by the popular game Blocked In, available on the Windo
 - [MVP List](https://github.com/chunter3311/congestion/wiki/Minimum-Viable-Features)
 - [Sample State](https://github.com/chunter3311/congestion/wiki/Sample-Frontend-Data-State)
 - [Schema](https://github.com/chunter3311/congestion/wiki/Database-Schema)
-- [Wireframes](https://github.com/chunter3311/congestion/wiki/Wireframes)
+- [Mock-Ups](https://github.com/chunter3311/congestion/wiki/Wireframes)
