@@ -13,7 +13,7 @@
 
 ***
 
-![Single Puzzle Details](https://i.imgur.com/uuLddcW.jpg)
+![Single Puzzle Details](https://i.imgur.com/HMuSG1q.jpg)
 **Single Puzzle Details**
 
 ***
